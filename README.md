@@ -4,7 +4,7 @@ Plateforme SaaS de vente en ligne pour les coopératives d'artisans marocains.
 Projet fil rouge du module M114 · Développement web et génie logiciel (INNIA, Settat).
 
 ## Auteur
-
+Projet réalisé individuellement dans le cadre du module M114.
 | Nom | Compte GitHub | Rôle au TP1 |
 |---|---|---|
 | Comlan Bernard Mawuéna DIABO | @diab-hub | pilote |
